@@ -1,0 +1,10 @@
+{
+    "user1": {
+        "salt": "8c38d9842b15f0386d27af512740634d",
+        "password_hash": "70974923f0c7938446d9f8e86bd4fe8cfbb283ef3ea3b46b01eef5399298d507"
+    },
+    "user2": {
+        "salt": "0ab9051e332b2a6a5327725fb0d8e1c8",
+        "password_hash": "e818aa28517e30a352828da58b2a944f21e908b646684adc9f9d222388dd3923"
+    }
+}
