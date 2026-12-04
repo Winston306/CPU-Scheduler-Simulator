@@ -53,6 +53,11 @@ python -m unittest test_authorization
 | `test_authentication.py`  | Manual demo script for authentication          |
 | `users.json`              | Stored usernames, salts, and password hashes   |
 
-## Authors
 
-<!-- Add group member names here -->
+## Acknowledgments
+
+- Scheduling policies and the response/turnaround/wait metrics follow the
+  descriptions in *Operating Systems: Three Easy Pieces* (Remzi and Andrea
+  Arpaci-Dusseau) and its `cpu-sched` homework simulator
+  (https://github.com/remzi-arpacidusseau/ostep-homework). The implementation,
+  GUI, authentication, and authorization are our own work.
